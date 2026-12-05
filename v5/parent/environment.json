@@ -1,0 +1,14 @@
+{
+  "python": "3.13.16 (main, Oct  1 2026, 15:40:24) [GCC 13.3.0]",
+  "torch": "2.11.0+cu130",
+  "transformers": "4.57.6",
+  "peft": "0.17.1",
+  "base_model": "UBC-NLP/AraT5v2-base-1024",
+  "base_revision": "3c74d91ba69456bf63c4657e37b0af39faecb26d",
+  "gpu": "Tesla T4",
+  "dataset_counts": {
+    "train": 6355,
+    "validation": 883,
+    "test": 684
+  }
+}

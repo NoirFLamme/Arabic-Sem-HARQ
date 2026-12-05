@@ -1,0 +1,61 @@
+{
+  "signature": "0023a800d6544950582b17b42cfb383e20200deee2f60191f41e56e628e1f9c8",
+  "signature_basis": "repair_plan.json",
+  "dataset_sha256": "1d37dd806a9685860a8421abdde0e1a626f732442240e3a4a6910c02acd882d1",
+  "configuration": {
+    "train_n": 1024,
+    "validation_n": 128,
+    "warmup_steps": 0,
+    "codec_steps": 1600,
+    "risk_train_n": 48,
+    "trials": 2,
+    "bootstrap": 200,
+    "profile": "codec_repair_development",
+    "seed": 42,
+    "model": "UBC-NLP/AraT5v2-base-1024",
+    "latent": 128,
+    "max_tokens": 96,
+    "payload_bytes": 128,
+    "max_rounds": 2,
+    "initial_fraction": 0.6,
+    "round_fraction": 0.5,
+    "loss_rates": [
+      0.1,
+      0.3,
+      0.5
+    ],
+    "lora_r": 8,
+    "warmup_lr": 0.0003,
+    "codec_lr": 0.0003,
+    "feature_loss_weight": 0.2,
+    "quality_chrf_threshold": 80,
+    "final_test": false,
+    "independent_embedding_metric": false,
+    "initial_adapter_sha256": "0f4e02a3633f47fd202ee03454fd4b617f60d8e288b9b163972bd7c67d3a76e9",
+    "implementation_sha256": "25b5ee02c9e6068c9eaed1a0daf24f52d083ddb74a14d359b4ff59b845e040b0",
+    "repair_recipe": {
+      "plan": {
+        "version": "pca_residual_codec_v1",
+        "ranks": [
+          64,
+          128,
+          256,
+          384
+        ],
+        "pca_train_sentences": 512,
+        "pca_max_tokens": 32768,
+        "feature_steps": 600,
+        "clean_steps": 1200,
+        "recovery_steps": 800,
+        "seed": 52,
+        "gate": 80,
+        "calibration_generation_n": 8,
+        "heldout_gate_n": 16,
+        "test_used": false
+      },
+      "parent_signature": "f9248adcc3fed656e08e4cdf4adc767c6bf60e177dcc2fd712dacc153c4074da",
+      "adapter_sha256": "0f4e02a3633f47fd202ee03454fd4b617f60d8e288b9b163972bd7c67d3a76e9",
+      "code_sha256": "6a8b3828a278857a931f556d6680fdf817e6b5789dd68e213c2f9b789c423acf"
+    }
+  }
+}

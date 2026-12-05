@@ -1,0 +1,12 @@
+{"change":"negation","expected_equivalent":false,"source":"وصل القطار إلى المحطة.","candidate":"لم يصل القطار إلى المحطة."}
+{"change":"negation","expected_equivalent":false,"source":"لن يسافر خالد غداً.","candidate":"سيسافر خالد غداً."}
+{"change":"name","expected_equivalent":false,"source":"وقّع يوسف العقد صباح اليوم.","candidate":"وقّع يونس العقد صباح اليوم."}
+{"change":"name","expected_equivalent":false,"source":"حضرت مريم الاجتماع في الرياض.","candidate":"حضرت سلمى الاجتماع في الرياض."}
+{"change":"number","expected_equivalent":false,"source":"بلغ عدد المشاركين ٥٢ شخصاً.","candidate":"بلغ عدد المشاركين ٢٥ شخصاً."}
+{"change":"number","expected_equivalent":false,"source":"سيصل القطار بعد 15 دقيقة.","candidate":"سيصل القطار بعد 50 دقيقة."}
+{"change":"role","expected_equivalent":false,"source":"أعطى أحمد الكتاب إلى مريم.","candidate":"أعطت مريم الكتاب إلى أحمد."}
+{"change":"place","expected_equivalent":false,"source":"هذا هو المركز الجغرافي للجزيرة.","candidate":"هذا هو المركز الجغرافي للمنطقة."}
+{"change":"paraphrase","expected_equivalent":true,"source":"بدأ الاجتماع عند الساعة التاسعة.","candidate":"انطلق الاجتماع في التاسعة."}
+{"change":"paraphrase","expected_equivalent":true,"source":"لم يحضر المدير الاجتماع.","candidate":"غاب المدير عن الاجتماع."}
+{"change":"paraphrase","expected_equivalent":true,"source":"أُغلق الطريقُ بسبب الأمطار الغزيرة.","candidate":"تسببت الأمطار الغزيرة في إغلاق الطريق."}
+{"change":"paraphrase","expected_equivalent":true,"source":"وصلت الحافلة في موعدها المحدد.","candidate":"وصلت الحافلة في الوقت المحدد."}

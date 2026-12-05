@@ -1,0 +1,12 @@
+{
+  "signature": "0023a800d6544950582b17b42cfb383e20200deee2f60191f41e56e628e1f9c8",
+  "intact_validation_chrf": 99.7782437287114,
+  "erasure_30pct_validation_chrf": 62.53750443201278,
+  "channels_run": true,
+  "evaluation_split": "validation",
+  "test_used": false,
+  "research_validation_complete": false,
+  "codec_architecture": "StableCodec; not interchangeable with original Codec",
+  "feature_dimension_ratio": 6.0,
+  "warning": "Feature dimension reduction does not establish byte savings over raw UTF-8."
+}

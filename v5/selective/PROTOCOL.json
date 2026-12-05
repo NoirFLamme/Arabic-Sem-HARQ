@@ -1,0 +1,63 @@
+{
+  "version": "v4_selective_fde_fir",
+  "paper": "https://arxiv.org/html/2404.08490v2",
+  "scope": "Arabic single-task adaptation with active learned FDE and gradient FIR. CRC stop. Frozen pretrained receiver reused; no vehicle multitask full E2E/Gumbel reproduction.",
+  "training": {
+    "train_sentences": 512,
+    "validation_sentences": 32,
+    "fir_sentences": 64,
+    "fde_steps": 1200,
+    "seed": 20261113
+  },
+  "protocol": {
+    "initial_fraction": 0.75,
+    "round_capacity_fraction": 0.75,
+    "risk_threshold": 0.5,
+    "rounds": 3,
+    "copy_schedule": {
+      "-6": [
+        16,
+        32,
+        52
+      ],
+      "0": [
+        4,
+        8,
+        14
+      ],
+      "6": [
+        1,
+        2,
+        4
+      ]
+    },
+    "feedback": "one ACK/NACK bit each round and N valid complex-coordinate binary repair-mask bits only when another selective round is requested",
+    "gain_header": "32 reliable gain bits each attempted round; CRC32 once per message",
+    "fallback": "repair flagged features first, add unseen features in FIR order, fill spare capacity with highest-risk remaining rechecks"
+  },
+  "new_test_intent": {
+    "sentences": 32,
+    "trials": 2,
+    "snr_db": [
+      -6,
+      0,
+      6
+    ],
+    "packet_loss": [
+      0.0,
+      0.3
+    ],
+    "selection_seed": 202611134,
+    "exclude_all_prior_test_ids": true,
+    "read_only_after_source_weight_protocol_freeze": true,
+    "methods": [
+      "selective_fde_fir",
+      "selective_analytic_fir",
+      "selective_fde_uniform",
+      "whole_copy_crc_control",
+      "utf8_coded_harq",
+      "compressed_utf8_coded_harq",
+      "adaptive_subword_coded_harq"
+    ]
+  }
+}

@@ -1,0 +1,86 @@
+{
+  "version": "v5_entropy_snr_fde_fir",
+  "paper": "https://arxiv.org/html/2404.08490v2",
+  "default_snr_mode": "per_symbol",
+  "theta0_db": 1.0,
+  "initial_fraction": 0.75,
+  "round_capacity_fraction": 0.75,
+  "risk_threshold": 0.5,
+  "max_rounds": 3,
+  "copy_schedule": {
+    "-6": [
+      16,
+      32,
+      52
+    ],
+    "0": [
+      4,
+      8,
+      14
+    ],
+    "6": [
+      1,
+      2,
+      4
+    ]
+  },
+  "scope": "Replace CRC decision by published entropy/SNR inequality. Single text-generation entropy adaptation, original V4 neural models/FDE/FIR/copy budgets retained. Not full paper vehicle multitask training.",
+  "uncertainty": "Mean raw next-token posterior entropy on own generated prefix, PAD and post-EOS excluded; EOS included. No gold text or random auxiliary head.",
+  "snr": "Default literal Eq20: 2*P/sigma2 times sum of selected-coordinate channel energy over received physical copies; P=1, sigma2=N0. Erased frames contribute zero. per_symbol divides each frame energy by its selected count and is an explicitly separate sensitivity adaptation.",
+  "threshold": "min(theta0*(1+H), theta0*(1+ln vocabulary_size)); theta0=10**(1/10) in linear units; strict greater-than.",
+  "stopping": "ACK on criterion and valid received nonempty candidate, or NACK until maximum3 total rounds. No neural CRC and no reference quality in decisions.",
+  "costs": "ACK/NACK1 bit per attempted round; N-bit binary request mask per actual selective retry; gain32 bits per attempted round. Neural CRC0 bits. All sent and lost frames charged.",
+  "validation_plan": {
+    "sentences": 8,
+    "snr_db": [
+      -6,
+      0,
+      6
+    ],
+    "frame_loss": [
+      0.0,
+      0.3
+    ],
+    "noise_seeds_per_condition": 1,
+    "modes": [
+      "paper_sum",
+      "per_symbol",
+      "v4_crc_control"
+    ],
+    "scope": "validation only; no new held-out test, no V4 test reuse for tuning"
+  },
+  "default_mode": "text",
+  "calibrated_theta0_db": 13.0,
+  "literal_reference_mode": {
+    "snr_mode": "paper_sum",
+    "theta0_db": 1.0,
+    "status": "Published numerical formula reference, not calibrated for text. The vector sum is dimension dependent and can stop prematurely."
+  },
+  "calibration_plan": {
+    "split": "validation",
+    "sentences": 8,
+    "snr_db": [
+      -6,
+      0,
+      6
+    ],
+    "frame_loss": [
+      0.0,
+      0.3
+    ],
+    "noise_seeds_per_condition": 1,
+    "collection": "Force3 rounds only to collect validation receiver prefixes; no reference enters model predictions, FDE, FIR or channel. Offline reference-based scoring selects one fixed threshold. Default inference never forces the trace.",
+    "theta0_grid_db": [
+      1.0,
+      4.0,
+      7.0,
+      10.0,
+      13.0,
+      16.0,
+      20.0
+    ],
+    "snr_mode": "per_symbol",
+    "selection": "Minimize mean complex data symbols subject to overall chrF no more than0.5 below the last valid full-budget candidate, and each SNR/loss condition no more than2.0 below its full-budget mean; if none feasible choose20dB and report failure of constraints. Ties favor smaller theta0.",
+    "scope": "Calibration on validation only; these outcomes are not independent test evidence. Literal1dB/vector-sum mode retained separately."
+  }
+}

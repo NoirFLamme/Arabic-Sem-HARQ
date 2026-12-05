@@ -1,0 +1,327 @@
+{
+  "scope": "training-derived global complex-dimension FIR, not word-level labels",
+  "training_sentences": 64,
+  "normalization": "mean score=1",
+  "ranking": [
+    {
+      "rank": 1,
+      "complex_dimension_zero_based": 0,
+      "importance": 2.9358115196228027
+    },
+    {
+      "rank": 2,
+      "complex_dimension_zero_based": 1,
+      "importance": 2.5438387393951416
+    },
+    {
+      "rank": 3,
+      "complex_dimension_zero_based": 2,
+      "importance": 2.032275676727295
+    },
+    {
+      "rank": 4,
+      "complex_dimension_zero_based": 4,
+      "importance": 1.7745895385742188
+    },
+    {
+      "rank": 5,
+      "complex_dimension_zero_based": 3,
+      "importance": 1.6505510807037354
+    },
+    {
+      "rank": 6,
+      "complex_dimension_zero_based": 5,
+      "importance": 1.4927293062210083
+    },
+    {
+      "rank": 7,
+      "complex_dimension_zero_based": 7,
+      "importance": 1.4876511096954346
+    },
+    {
+      "rank": 8,
+      "complex_dimension_zero_based": 6,
+      "importance": 1.3467133045196533
+    },
+    {
+      "rank": 9,
+      "complex_dimension_zero_based": 10,
+      "importance": 1.3393150568008423
+    },
+    {
+      "rank": 10,
+      "complex_dimension_zero_based": 9,
+      "importance": 1.3094474077224731
+    },
+    {
+      "rank": 11,
+      "complex_dimension_zero_based": 8,
+      "importance": 1.2331541776657104
+    },
+    {
+      "rank": 12,
+      "complex_dimension_zero_based": 11,
+      "importance": 1.2053732872009277
+    },
+    {
+      "rank": 13,
+      "complex_dimension_zero_based": 13,
+      "importance": 1.154371976852417
+    },
+    {
+      "rank": 14,
+      "complex_dimension_zero_based": 16,
+      "importance": 1.1392709016799927
+    },
+    {
+      "rank": 15,
+      "complex_dimension_zero_based": 14,
+      "importance": 1.1317884922027588
+    },
+    {
+      "rank": 16,
+      "complex_dimension_zero_based": 12,
+      "importance": 1.1168748140335083
+    },
+    {
+      "rank": 17,
+      "complex_dimension_zero_based": 15,
+      "importance": 1.0634711980819702
+    },
+    {
+      "rank": 18,
+      "complex_dimension_zero_based": 20,
+      "importance": 1.038924217224121
+    },
+    {
+      "rank": 19,
+      "complex_dimension_zero_based": 22,
+      "importance": 1.0221911668777466
+    },
+    {
+      "rank": 20,
+      "complex_dimension_zero_based": 18,
+      "importance": 1.0211312770843506
+    },
+    {
+      "rank": 21,
+      "complex_dimension_zero_based": 19,
+      "importance": 1.019729733467102
+    },
+    {
+      "rank": 22,
+      "complex_dimension_zero_based": 17,
+      "importance": 1.0142072439193726
+    },
+    {
+      "rank": 23,
+      "complex_dimension_zero_based": 23,
+      "importance": 1.0109095573425293
+    },
+    {
+      "rank": 24,
+      "complex_dimension_zero_based": 24,
+      "importance": 0.985713005065918
+    },
+    {
+      "rank": 25,
+      "complex_dimension_zero_based": 25,
+      "importance": 0.9395813941955566
+    },
+    {
+      "rank": 26,
+      "complex_dimension_zero_based": 26,
+      "importance": 0.9386312961578369
+    },
+    {
+      "rank": 27,
+      "complex_dimension_zero_based": 27,
+      "importance": 0.9247152209281921
+    },
+    {
+      "rank": 28,
+      "complex_dimension_zero_based": 29,
+      "importance": 0.9150189161300659
+    },
+    {
+      "rank": 29,
+      "complex_dimension_zero_based": 31,
+      "importance": 0.8962796926498413
+    },
+    {
+      "rank": 30,
+      "complex_dimension_zero_based": 32,
+      "importance": 0.8943541049957275
+    },
+    {
+      "rank": 31,
+      "complex_dimension_zero_based": 28,
+      "importance": 0.8940982818603516
+    },
+    {
+      "rank": 32,
+      "complex_dimension_zero_based": 40,
+      "importance": 0.8790674805641174
+    },
+    {
+      "rank": 33,
+      "complex_dimension_zero_based": 21,
+      "importance": 0.8699877262115479
+    },
+    {
+      "rank": 34,
+      "complex_dimension_zero_based": 33,
+      "importance": 0.8697490692138672
+    },
+    {
+      "rank": 35,
+      "complex_dimension_zero_based": 43,
+      "importance": 0.8528085947036743
+    },
+    {
+      "rank": 36,
+      "complex_dimension_zero_based": 34,
+      "importance": 0.8502204418182373
+    },
+    {
+      "rank": 37,
+      "complex_dimension_zero_based": 36,
+      "importance": 0.8467440605163574
+    },
+    {
+      "rank": 38,
+      "complex_dimension_zero_based": 39,
+      "importance": 0.8446044921875
+    },
+    {
+      "rank": 39,
+      "complex_dimension_zero_based": 35,
+      "importance": 0.8262708187103271
+    },
+    {
+      "rank": 40,
+      "complex_dimension_zero_based": 30,
+      "importance": 0.8246793150901794
+    },
+    {
+      "rank": 41,
+      "complex_dimension_zero_based": 41,
+      "importance": 0.8239756226539612
+    },
+    {
+      "rank": 42,
+      "complex_dimension_zero_based": 38,
+      "importance": 0.8225476741790771
+    },
+    {
+      "rank": 43,
+      "complex_dimension_zero_based": 37,
+      "importance": 0.8179304599761963
+    },
+    {
+      "rank": 44,
+      "complex_dimension_zero_based": 51,
+      "importance": 0.7802819609642029
+    },
+    {
+      "rank": 45,
+      "complex_dimension_zero_based": 48,
+      "importance": 0.7649084329605103
+    },
+    {
+      "rank": 46,
+      "complex_dimension_zero_based": 45,
+      "importance": 0.7617360353469849
+    },
+    {
+      "rank": 47,
+      "complex_dimension_zero_based": 47,
+      "importance": 0.7539636492729187
+    },
+    {
+      "rank": 48,
+      "complex_dimension_zero_based": 42,
+      "importance": 0.7507160305976868
+    },
+    {
+      "rank": 49,
+      "complex_dimension_zero_based": 44,
+      "importance": 0.7279365658760071
+    },
+    {
+      "rank": 50,
+      "complex_dimension_zero_based": 55,
+      "importance": 0.7142572402954102
+    },
+    {
+      "rank": 51,
+      "complex_dimension_zero_based": 53,
+      "importance": 0.7020575404167175
+    },
+    {
+      "rank": 52,
+      "complex_dimension_zero_based": 52,
+      "importance": 0.6985981464385986
+    },
+    {
+      "rank": 53,
+      "complex_dimension_zero_based": 46,
+      "importance": 0.6949084997177124
+    },
+    {
+      "rank": 54,
+      "complex_dimension_zero_based": 54,
+      "importance": 0.6900193691253662
+    },
+    {
+      "rank": 55,
+      "complex_dimension_zero_based": 50,
+      "importance": 0.6806908249855042
+    },
+    {
+      "rank": 56,
+      "complex_dimension_zero_based": 49,
+      "importance": 0.6619083285331726
+    },
+    {
+      "rank": 57,
+      "complex_dimension_zero_based": 59,
+      "importance": 0.6576557755470276
+    },
+    {
+      "rank": 58,
+      "complex_dimension_zero_based": 57,
+      "importance": 0.6509908437728882
+    },
+    {
+      "rank": 59,
+      "complex_dimension_zero_based": 63,
+      "importance": 0.6467368006706238
+    },
+    {
+      "rank": 60,
+      "complex_dimension_zero_based": 61,
+      "importance": 0.6249078512191772
+    },
+    {
+      "rank": 61,
+      "complex_dimension_zero_based": 60,
+      "importance": 0.612680196762085
+    },
+    {
+      "rank": 62,
+      "complex_dimension_zero_based": 56,
+      "importance": 0.6100820302963257
+    },
+    {
+      "rank": 63,
+      "complex_dimension_zero_based": 62,
+      "importance": 0.6094071865081787
+    },
+    {
+      "rank": 64,
+      "complex_dimension_zero_based": 58,
+      "importance": 0.6042587757110596
+    }
+  ]
+}

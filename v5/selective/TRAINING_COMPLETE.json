@@ -1,0 +1,8 @@
+{
+  "finished": true,
+  "test_read": false,
+  "selected_by": "lowest validation Brier",
+  "best_validation_brier": 0.14987833241684329,
+  "weight_sha256": "63450dd5cd749522d76289de91285153d0784cf549374fdeea500f60a8b92de8",
+  "fir_sha256": "0ab414015c29d1e88f8aed1009e647667fe4dc6c60221e2c9dfc4eafb336b008"
+}
